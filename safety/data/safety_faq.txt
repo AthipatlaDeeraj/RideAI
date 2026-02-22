@@ -1,0 +1,109 @@
+# Safety Support FAQ
+
+## General Questions
+
+**Q: How do you detect rash driving?**
+A: We use GPS data to analyze speed patterns during rides. Our system detects sudden acceleration/braking (changes >20 km/h within 1 second), excessive speeding, and erratic driving behavior. Each incident is scored based on severity.
+
+**Q: What happens when a driver gets a warning?**
+A: Drivers receive an in-app notification explaining the incident. After 2 warnings within 90 days, the driver's account is suspended and they must complete safety training before reactivation.
+
+**Q: How quickly are safety incidents addressed?**
+A: Automated warnings are sent immediately. Human review occurs within 4 hours for safety issues. Escalated cases receive management attention within 2-8 hours depending on severity.
+
+**Q: Can drivers appeal warnings?**
+A: Yes. Drivers can submit an appeal within 7 days through the support portal. Appeals are reviewed by the safety team within 48 hours.
+
+## Refunds and Compensation
+
+**Q: Will I get a refund for rash driving?**
+A: Yes. If our GPS data confirms rash driving (sudden speed changes, excessive speeding), you receive a full fare refund. Partial refunds (50%) may be issued for less severe cases.
+
+**Q: How long does a refund take to process?**
+A: Automatic refunds (wrong pickup, driver cancellation) are instant. Human-reviewed refunds for safety incidents are processed within 24-48 hours after investigation.
+
+**Q: What if I don't want a refund, just action against the driver?**
+A: You can decline the refund and still file a complaint. We'll investigate and take appropriate action based on our safety protocols.
+
+**Q: Can I get compensation beyond my fare?**
+A: For serious safety violations (phone usage >30%, verified rash driving), you may receive full refund plus a $5-$15 credit. Injury or accident cases are handled separately with case-by-case compensation.
+
+## Phone Usage Detection
+
+**Q: How do you detect phone usage?**
+A: In-cabin cameras use AI to detect when drivers are looking at or holding phones. The system samples every 2 seconds and calculates a detection rate. >15% detection rate triggers a violation.
+
+**Q: What if the driver was using GPS navigation?**
+A: Mounted phone usage for navigation is allowed. Our AI distinguishes between hand-held usage and mounted devices. Only hand-held phone usage is flagged.
+
+**Q: I saw my driver on their phone but didn't report it. Can I still get a refund?**
+A: Yes. Our automated detection runs on all rides. If phone usage was detected, you can request a retroactive refund within 7 days of the ride.
+
+## Escalation Process
+
+**Q: When does a case get escalated?**
+A: Cases escalate when: drivers reach 3 warnings, customers request manager review, incidents involve accidents/injuries, drivers dispute automated actions, or there are repeated issues with the same driver.
+
+**Q: Who handles escalated cases?**
+A: Level 2 escalations go to our Safety Team (respond within 4 hours). Level 3 escalations go to Safety Management (respond within 2-8 hours based on severity).
+
+**Q: Can I request immediate escalation?**
+A: Yes. Use keywords like "manager", "escalate", "legal", or "serious injury" in your support message and your case will be flagged for priority escalation.
+
+**Q: What happens during an escalation review?**
+A: A trained specialist reviews all data: GPS logs, camera footage (if applicable), customer complaint, driver response, and incident history. They may contact you for additional details.
+
+## Driver Suspensions
+
+**Q: How long are drivers suspended?**
+A: Typical suspensions are 7-14 days for third violations. Drivers must complete safety training before reactivation. Severe cases may result in permanent bans.
+
+**Q: Will I know if my driver was suspended?**
+A: For privacy reasons, we confirm "appropriate action was taken" but don't share specific disciplinary details. You can be assured all verified incidents result in consequences.
+
+**Q: What if I see the same problem driver again?**
+A: If a suspended driver is reassigned to you, please report immediately. This indicates a system error and we'll investigate. You can also block specific drivers through account settings (after 2 complaints).
+
+## Data and Privacy
+
+**Q: Does the driver know I reported them?**
+A: No. Drivers receive only incident type, date, and general feedback. They never receive your name, contact info, or exact complaint text. All reports are anonymized.
+
+**Q: How long do you keep incident reports?**
+A: Incident reports are retained for 7 years (legal requirement). GPS data is kept for 90 days unless part of an active case. Camera footage is stored for 30 days unless flagged.
+
+**Q: Can I request my incident data?**
+A: Yes. Submit a data request through account settings. You'll receive a copy of all your incident reports within 30 days.
+
+## Follow-up Actions
+
+**Q: What if the same issue happens again?**
+A: If you experience repeated safety issues, your case is automatically escalated. You may be offered: dedicated support contact, guaranteed different drivers, premium ride options at no extra cost.
+
+**Q: Can I provide additional evidence after filing my report?**
+A: Yes. You can upload photos, videos, or additional details to your case through the support portal for 7 days after the initial report.
+
+**Q: How do I check the status of my complaint?**
+A: All complaints receive a reference number. Check status via: support portal, "My Complaints" in app settings, or reply to your confirmation email.
+
+## Payment and Credits
+
+**Q: Where do refunds go?**
+A: Refunds return to your original payment method: credit card (3-5 business days), digital wallet (instant), or account credit (immediate).
+
+**Q: Can I choose account credit instead of refund?**
+A: Yes. Account credits are applied immediately and come with a 10% bonus (e.g., $10 refund = $11 credit).
+
+**Q: Do credits expire?**
+A: No. Account credits never expire but can only be used within the same account. Non-transferable.
+
+## Prevention and Training
+
+**Q: How do you prevent future incidents?**
+A: All drivers with warnings receive mandatory safety training covering: defensive driving, distraction avoidance, customer service. We also use incident data to improve driver screening and monitoring.
+
+**Q: Can I see my driver's safety rating before accepting a ride?**
+A: Yes. Driver profiles show: overall rating, total rides, years active, and safety badge (awarded to drivers with zero incidents in 90 days).
+
+**Q: What should I do if I feel unsafe during a ride?**
+A: Use the in-app emergency button to: alert our safety team immediately, share live location with emergency contacts, request police dispatch if needed. You can also ask the driver to stop and end the ride safely.

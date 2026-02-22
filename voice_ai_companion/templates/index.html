@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ride Voice Assistant</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 80px;
+            background: #f5f5f5;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .start { background: green; color: white; }
+        .stop { background: red; color: white; }
+
+        #status {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        #result {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .recording {
+            color: red;
+            font-weight: bold;
+        }
+
+        #ride-input-container {
+            margin-top: 40px;
+        }
+
+        #rideText {
+            width: 60%;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        #micButton {
+            padding: 10px 16px;
+            font-size: 16px;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>🚕 Ride Voice Assistant</h2>
+
+<button class="start" onclick="startRecording()">Start Recording</button>
+<button class="stop" onclick="stopRecording()">Stop Recording</button>
+
+<p id="status"></p>
+
+<div id="result"></div>
+
+<div id="ride-input-container">
+    <h3>Voice-to-text ride input (Web Speech API)</h3>
+    <input id="rideText" type="text" placeholder="Say your ride request..." />
+    <button id="micButton" onclick="startVoiceInput()">🎤</button>
+</div>
+
+<script>
+let mediaRecorder;
+let audioChunks = [];
+
+async function startRecording() {
+    document.getElementById("status").innerText = "🔴 Recording...";
+    document.getElementById("status").classList.add("recording");
+    document.getElementById("result").innerHTML = "";
+
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    mediaRecorder = new MediaRecorder(stream);
+
+    mediaRecorder.start();
+
+    mediaRecorder.ondataavailable = event => {
+        audioChunks.push(event.data);
+    };
+}
+
+async function stopRecording() {
+    document.getElementById("status").innerText = "⏳ Processing...";
+    document.getElementById("status").classList.remove("recording");
+
+    mediaRecorder.stop();
+
+    mediaRecorder.onstop = async () => {
+        const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+        audioChunks = [];
+
+        const formData = new FormData();
+        formData.append("file", audioBlob, "recording.webm");
+
+        const response = await fetch("/transcribe", {
+            method: "POST",
+            body: formData,
+        });
+
+        const result = await response.json();
+
+        if (result.error) {
+            document.getElementById("status").innerText = "❌ Error";
+            document.getElementById("result").innerHTML = JSON.stringify(result);
+            return;
+        }
+
+        document.getElementById("status").innerText = "✅ Done";
+
+        document.getElementById("result").innerHTML = `
+            <h3>Transcript:</h3>
+            <p>${result.transcript}</p>
+
+            <h3>Confidence:</h3>
+            <p>${result.confidence}</p>
+
+            <h3>Extracted Ride Details:</h3>
+            <pre>${JSON.stringify(result.ride_details, null, 2)}</pre>
+        `;
+    };
+}
+
+// Web Speech API based input -> /extract-ride
+function startVoiceInput() {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+        alert("Web Speech API is not supported in this browser.");
+        return;
+    }
+
+    const recognition = new SpeechRecognition();
+    recognition.lang = 'en-IN';
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.onstart = () => {
+        document.getElementById("status").innerText = "🎙️ Listening...";
+    };
+
+    recognition.onerror = (event) => {
+        console.error('Speech recognition error', event);
+        document.getElementById("status").innerText = "❌ Speech error";
+    };
+
+    recognition.onresult = async (event) => {
+        const transcript = event.results[0][0].transcript;
+        document.getElementById("rideText").value = transcript;
+        document.getElementById("status").innerText = "⏳ Extracting ride details...";
+
+        try {
+            const resp = await fetch("/extract-ride", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ text: transcript }),
+            });
+
+            const data = await resp.json();
+            console.log("Ride extraction response", data);
+            document.getElementById("status").innerText = "✅ Extracted";
+            document.getElementById("result").innerHTML = `
+                <h3>Recognized text:</h3>
+                <p>${transcript}</p>
+                <h3>Extracted Ride Details (from /extract-ride):</h3>
+                <pre>${JSON.stringify(data, null, 2)}</pre>
+            `;
+        } catch (err) {
+            console.error(err);
+            document.getElementById("status").innerText = "❌ Error calling /extract-ride";
+        }
+    };
+
+    recognition.start();
+}
+</script>
+
+</body>
+</html>

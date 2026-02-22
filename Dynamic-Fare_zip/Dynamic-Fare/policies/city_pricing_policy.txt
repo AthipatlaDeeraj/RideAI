@@ -1,0 +1,13 @@
+City-Specific Pricing Policy
+============================
+
+1. Each city has a base fare, distance rate, and time rate tuned to
+   local operating costs and regulations.
+2. Bengaluru fares reflect typical fuel, maintenance, and earning
+   requirements for that market.
+3. City-specific caps or discounts may apply, such as maximum
+   multipliers, night-time rules, or regulatory ceilings.
+4. Any city-level caps apply to the combined result of base fare,
+   surge, traffic, and weather multipliers.
+5. Pricing rules are reviewed regularly to stay aligned with local
+   regulations and fairness principles.

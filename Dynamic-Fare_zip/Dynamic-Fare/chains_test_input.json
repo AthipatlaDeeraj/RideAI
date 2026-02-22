@@ -1,0 +1,16 @@
+{
+  "base_fare": 80,
+  "distance_km": 8,
+  "distance_charge": 120,
+  "time_minutes": 15,
+  "time_charge": 40,
+  "surge_multiplier": 1.5,
+  "demand_supply_ratio": 2.1,
+  "final_fare": 360,
+  "ride_type": "car",
+  "city": "Hyderabad",
+  "pickup_lat": 17.385,
+  "pickup_lng": 78.486,
+  "drop_lat": 17.450,
+  "drop_lng": 78.380
+}

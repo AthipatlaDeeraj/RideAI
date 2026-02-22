@@ -1,0 +1,116 @@
+# Ride Aggregator - Frequently Asked Questions
+
+## Account & Registration
+
+Q: How do I create an account?
+A: You can create an account by downloading our app and signing up with your phone number. For customers, registration is instant. For drivers, you'll need to upload your driving license, vehicle registration, and complete a verification process.
+
+Q: Is there a fee to create an account?
+A: No, creating an account is completely free for both customers and drivers.
+
+Q: How do I reset my password?
+A: Click on "Forgot Password" on the login screen and enter your registered phone number. You'll receive an OTP to reset your password.
+
+Q: Can I have both a customer and driver account?
+A: Yes, but you'll need to use different phone numbers for each account type.
+
+## Booking Rides
+
+Q: How do I book a ride?
+A: Open the app, enter your pickup and drop-off locations, select your preferred vehicle type, and confirm your booking. You'll be matched with a nearby driver.
+
+Q: What vehicle types are available?
+A: We offer Economy, Premium, Shared, and Luxury ride options. Each type has different pricing and features.
+
+Q: How long does it take to find a driver?
+A: Typically, drivers are matched within 2-5 minutes. During peak hours, it might take slightly longer.
+
+Q: Can I schedule a ride in advance?
+A: Yes, you can schedule rides up to 7 days in advance through the app.
+
+Q: Can I add multiple stops during my ride?
+A: Currently, we support single pickup and drop-off locations. Multiple stops feature is coming soon.
+
+## Pricing & Payments
+
+Q: How is the fare calculated?
+A: Fares are calculated based on base fare + distance traveled (per km) + time taken (per minute) + ride type multiplier + surge pricing during peak hours.
+
+Q: What payment methods do you accept?
+A: We accept cash, credit/debit cards, digital wallets, and UPI payments.
+
+Q: What is surge pricing?
+A: During high-demand periods (peak hours 8-10 AM and 5-8 PM, or night hours 11 PM-6 AM), surge multipliers are applied to ensure driver availability.
+
+Q: Can I get a fare estimate before booking?
+A: Yes, the app shows an estimated fare before you confirm your booking.
+
+Q: Are there any hidden charges?
+A: No, all charges are shown upfront. The only additional charges would be for tolls or parking fees if applicable.
+
+Q: Do you offer discounts or promo codes?
+A: Yes, we regularly offer promotional discounts for new users and loyal customers. Check the "Offers" section in the app.
+
+## Driver Information
+
+Q: How do I become a driver?
+A: Download the driver app, complete registration with your personal details, upload required documents (driving license, vehicle registration, vehicle insurance), and wait for admin approval.
+
+Q: What documents do I need to become a driver?
+A: You need a valid driving license, vehicle registration certificate, vehicle insurance, and a profile photo.
+
+Q: How long does driver verification take?
+A: Driver verification typically takes 24-48 hours after all documents are submitted.
+
+Q: How do drivers get paid?
+A: Drivers receive their earnings through direct bank transfer on a weekly basis. You can also opt for instant payout for a small fee.
+
+Q: What commission does the platform charge?
+A: The platform charges a service commission on each ride. The exact percentage is disclosed during driver registration.
+
+## Safety & Security
+
+Q: How do you ensure rider safety?
+A: We verify all drivers, provide OTP-based ride verification, offer real-time ride tracking, emergency SOS button, and 24/7 customer support.
+
+Q: What is the OTP verification process?
+A: When a driver arrives, they must enter a 4-digit OTP that's shown on your screen to start the ride. This ensures you're getting into the right vehicle.
+
+Q: Can I share my trip details with family/friends?
+A: Yes, you can share real-time trip tracking with your emergency contacts through the app.
+
+Q: What should I do in case of an emergency?
+A: Use the SOS button in the app to immediately alert our safety team and your emergency contacts.
+
+## Cancellations & Refunds
+
+Q: Can I cancel a ride?
+A: Yes, you can cancel a ride. However, cancellation fees may apply if you cancel after a driver has been assigned and is on their way.
+
+Q: What is the cancellation policy?
+A: Free cancellation within 2 minutes of booking. After that, a small cancellation fee applies to compensate the driver.
+
+Q: How long does it take to receive a refund?
+A: Refunds are processed within 5-7 business days and credited back to your original payment method.
+
+## Technical Support
+
+Q: The app is not working properly. What should I do?
+A: Try updating to the latest version, clear app cache, or reinstall the app. If issues persist, contact our support team.
+
+Q: How do I contact customer support?
+A: You can reach us through the in-app chat support, email at support@rideaggregator.com, or call our 24/7 helpline.
+
+Q: Can I use the app without internet?
+A: An internet connection is required to book rides and use real-time features. However, you can view past ride history offline.
+
+## Ratings & Reviews
+
+Q: How does the rating system work?
+A: After each ride, customers can rate drivers on a 5-star scale and leave comments. Drivers can also rate customers.
+
+Q: What happens if my rating is low as a driver?
+A: Consistently low ratings may result in account review and additional training requirements. Maintaining a 4+ rating is recommended.
+
+Q: Can I change my rating after submitting it?
+A: Ratings cannot be changed once submitted. Please rate carefully and fairly.

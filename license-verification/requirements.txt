@@ -1,0 +1,24 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Azure OCR
+azure-cognitiveservices-vision-computervision==0.9.0
+msrest==0.7.1
+
+# Image Processing
+Pillow==10.1.0
+
+# LangChain + OpenAI
+langchain==0.1.0
+langchain-openai==0.0.2
+langsmith==0.0.77
+openai==1.6.1
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# Database  
+motor==3.3.2

@@ -1,0 +1,32 @@
+# FastAPI and ASGI Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# LangChain Core
+langchain==0.1.6
+langchain-core>=0.1.22
+langchain-community>=0.0.19
+langchain-openai>=0.0.5
+
+# OpenAI
+openai==1.10.0
+
+# Vector Store - FAISS
+faiss-cpu==1.8.0
+
+# Document Processing
+pypdf==4.0.1
+python-multipart==0.0.6
+
+# Environment Variables
+python-dotenv==1.0.0
+python-decouple==3.8
+
+# Utilities
+aiohttp==3.9.1
+httpx==0.26.0
+
+# Optional: LangSmith for tracing
+langsmith==0.0.87

@@ -1,0 +1,12 @@
+Traffic Pricing Policy
+======================
+
+1. Traffic conditions are estimated using real-time route travel time
+   compared against typical no-traffic travel time.
+2. When traffic delay is small, fares are not significantly adjusted.
+3. When traffic delay is moderate or heavy, a traffic multiplier may be
+   applied to partially compensate for driver time lost in congestion.
+4. The traffic multiplier grows with additional delay but is capped to
+   avoid unreasonable prices.
+5. The traffic component is always disclosed as part of the fare
+   explanation so riders can understand its impact.

@@ -1,0 +1,10 @@
+Surge Pricing Policy
+=====================
+
+1. Surge pricing is applied when demand significantly exceeds available drivers.
+2. The surge multiplier reflects the relative demand-supply imbalance.
+3. Higher demand-supply ratios result in higher surge multipliers, within
+   configured safety and regulatory caps.
+4. Surge multipliers are always communicated transparently to riders.
+5. Surge may be reduced or disabled in emergency or disaster scenarios
+   in line with fairness and regulatory expectations.

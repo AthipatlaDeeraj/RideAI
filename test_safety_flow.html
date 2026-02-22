@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Safety Flow Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; background: #4CAF50; color: white; border: none; border-radius: 4px; }
+        button:hover { background: #45a049; }
+        .log { background: #f0f0f0; padding: 10px; margin: 10px 0; border-radius: 4px; max-height: 400px; overflow-y: auto; }
+        .log pre { margin: 5px 0; font-size: 12px; }
+        .success { color: green; }
+        .error { color: red; }
+        .info { color: blue; }
+        input { padding: 8px; margin: 5px; width: 200px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ Safety Flow Test</h1>
+        
+        <div>
+            <input type="text" id="driverId" value="driver_demo" placeholder="Driver ID">
+            <input type="text" id="rideId" value="demo_ride_123" placeholder="Ride ID">
+        </div>
+
+        <h2>Customer Actions:</h2>
+        <button onclick="reportRashDriving()">🚗 Report Rash Driving</button>
+        <button onclick="reportPhoneUsage()">📱 Report Phone Usage</button>
+        <button onclick="checkDriverStatus()">📊 Check Driver Status</button>
+        <button onclick="clearLog()">🗑️ Clear Log</button>
+
+        <h2>Console Log:</h2>
+        <div class="log" id="log"></div>
+    </div>
+
+    <script>
+        const SAFETY_API = 'http://localhost:8002';
+
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('log');
+            const pre = document.createElement('pre');
+            pre.className = type;
+            pre.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            logDiv.appendChild(pre);
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+        }
+
+        async function reportRashDriving() {
+            const driverId = document.getElementById('driverId').value;
+            const rideId = document.getElementById('rideId').value;
+            
+            log(`🚗 Reporting rash driving for driver: ${driverId}, ride: ${rideId}`, 'info');
+            
+            const speedData = [60, 80, 95, 110, 105, 85, 70]; // High severity data
+            const timestamps = speedData.map((_, i) => 
+                new Date(Date.now() - (speedData.length - i) * 1000).toISOString()
+            );
+
+            try {
+                const response = await fetch(`${SAFETY_API}/safety/rash-report`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        driver_id: driverId,
+                        ride_id: rideId,
+                        speed_data: speedData,
+                        timestamps: timestamps
+                    })
+                });
+
+                if (!response.ok) {
+                    const error = await response.text();
+                    log(`❌ Error: ${response.status} - ${error}`, 'error');
+                    return;
+                }
+
+                const result = await response.json();
+                log(`✅ Success! Severity: ${result.severity}, Warned: ${result.driver_warned}, Escalated: ${result.escalated}`, 'success');
+                log(`📝 Details: ${JSON.stringify(result.details, null, 2)}`, 'info');
+                
+                // Auto-check status after 1 second
+                setTimeout(checkDriverStatus, 1000);
+            } catch (error) {
+                log(`❌ Network Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function reportPhoneUsage() {
+            const driverId = document.getElementById('driverId').value;
+            const rideId = document.getElementById('rideId').value;
+            
+            log(`📱 Reporting phone usage for driver: ${driverId}, ride: ${rideId}`, 'info');
+            
+            const timestamps = Array(5).fill(0).map((_, i) => 
+                new Date(Date.now() - (5 - i) * 2000).toISOString()
+            );
+
+            try {
+                const response = await fetch(`${SAFETY_API}/safety/phone-usage`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        driver_id: driverId,
+                        ride_id: rideId,
+                        detection_timestamps: timestamps
+                    })
+                });
+
+                if (!response.ok) {
+                    const error = await response.text();
+                    log(`❌ Error: ${response.status} - ${error}`, 'error');
+                    return;
+                }
+
+                const result = await response.json();
+                log(`✅ Success! Severity: ${result.severity}, Warned: ${result.driver_warned}, Escalated: ${result.escalated}`, 'success');
+                log(`📝 Details: ${JSON.stringify(result.details, null, 2)}`, 'info');
+                
+                // Auto-check status after 1 second
+                setTimeout(checkDriverStatus, 1000);
+            } catch (error) {
+                log(`❌ Network Error: ${error.message}`, 'error');
+            }
+        }
+
+        async function checkDriverStatus() {
+            const driverId = document.getElementById('driverId').value;
+            
+            log(`📊 Checking status for driver: ${driverId}`, 'info');
+
+            try {
+                const response = await fetch(`${SAFETY_API}/safety/driver/${driverId}/status`);
+
+                if (!response.ok) {
+                    const error = await response.text();
+                    log(`❌ Error: ${response.status} - ${error}`, 'error');
+                    return;
+                }
+
+                const status = await response.json();
+                log(`✅ Driver Status Retrieved!`, 'success');
+                log(`📊 Total Warnings: ${status.total_warnings}`, 'info');
+                log(`🚨 Escalation Count: ${status.escalation_count}`, 'info');
+                log(`📈 Safety Score: ${status.safety_score}`, 'info');
+                log(`🔢 Recent Incidents: ${status.recent_incidents?.length || 0}`, 'info');
+                
+                if (status.recent_incidents && status.recent_incidents.length > 0) {
+                    log(`\n📋 RECENT INCIDENTS:`, 'info');
+                    status.recent_incidents.forEach((incident, i) => {
+                        log(`  ${i + 1}. Type: ${incident.type}, Severity: ${incident.severity}, Warned: ${incident.warned}`, 'info');
+                        log(`     Time: ${incident.timestamp}`, 'info');
+                        if (incident.data?.ride_id) {
+                            log(`     Ride: ${incident.data.ride_id}`, 'info');
+                        }
+                    });
+                }
+            } catch (error) {
+                log(`❌ Network Error: ${error.message}`, 'error');
+            }
+        }
+
+        // Initial log
+        log('🛡️ Safety Flow Test Ready!', 'success');
+        log('👉 Click "Report Rash Driving" to trigger a HIGH severity incident', 'info');
+        log('👉 The driver should see a warning on http://localhost:5173/driver', 'info');
+    </script>
+</body>
+</html>

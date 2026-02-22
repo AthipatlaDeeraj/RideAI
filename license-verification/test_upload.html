@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR License Upload Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 4px;
+            display: none;
+        }
+        .result.success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+        }
+        .result.error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+        }
+        .result h3 {
+            margin-top: 0;
+        }
+        .extracted-text {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            white-space: pre-wrap;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+        .loading {
+            display: none;
+            margin-top: 20px;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🪪 Driver License OCR Test</h1>
+        
+        <form id="uploadForm">
+            <div class="form-group">
+                <label for="driverId">Driver ID:</label>
+                <input type="text" id="driverId" name="driver_id" value="test_driver_001" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="signupName">Signup Name:</label>
+                <input type="text" id="signupName" name="signup_name" value="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="file">License Image (JPG/PNG):</label>
+                <input type="file" id="file" name="file" accept="image/*" required>
+            </div>
+            
+            <button type="submit" id="submitBtn">Upload & Verify</button>
+            
+            <div class="loading" id="loading">
+                ⏳ Processing with Azure OCR + DeepSeek AI...
+            </div>
+        </form>
+        
+        <div class="result" id="result"></div>
+    </div>
+
+    <script>
+        const form = document.getElementById('uploadForm');
+        const resultDiv = document.getElementById('result');
+        const loadingDiv = document.getElementById('loading');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Reset result
+            resultDiv.style.display = 'none';
+            resultDiv.className = 'result';
+            loadingDiv.style.display = 'block';
+            submitBtn.disabled = true;
+            
+            // Create FormData
+            const formData = new FormData();
+            formData.append('file', document.getElementById('file').files[0]);
+            formData.append('driver_id', document.getElementById('driverId').value);
+            formData.append('signup_name', document.getElementById('signupName').value);
+            
+            try {
+                const response = await fetch('http://localhost:8003/driver/upload-license', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                loadingDiv.style.display = 'none';
+                submitBtn.disabled = false;
+                
+                if (response.ok) {
+                    resultDiv.className = 'result success';
+                    resultDiv.innerHTML = `
+                        <h3>✅ ${data.status === 'verified' ? 'Verified' : 'Rejected'}</h3>
+                        <p><strong>Status:</strong> ${data.status}</p>
+                        <p><strong>Reason:</strong> ${data.reason}</p>
+                        <p><strong>Confidence:</strong> ${(data.confidence * 100).toFixed(0)}%</p>
+                        <p><strong>AI Message:</strong></p>
+                        <p>${data.ai_message}</p>
+                        <p><strong>Extracted Text:</strong></p>
+                        <div class="extracted-text">${data.extracted_text}</div>
+                        <p><strong>Verified At:</strong> ${new Date(data.verified_at).toLocaleString()}</p>
+                    `;
+                } else {
+                    resultDiv.className = 'result error';
+                    resultDiv.innerHTML = `
+                        <h3>❌ Error</h3>
+                        <p>${data.detail || 'Unknown error occurred'}</p>
+                    `;
+                }
+                
+                resultDiv.style.display = 'block';
+                
+            } catch (error) {
+                loadingDiv.style.display = 'none';
+                submitBtn.disabled = false;
+                resultDiv.className = 'result error';
+                resultDiv.innerHTML = `
+                    <h3>❌ Network Error</h3>
+                    <p>${error.message}</p>
+                    <p>Make sure the service is running on http://localhost:8003</p>
+                `;
+                resultDiv.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

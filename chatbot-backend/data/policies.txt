@@ -1,0 +1,128 @@
+# Ride Aggregator - Policies and Guidelines
+
+## Privacy Policy
+
+### Data Collection
+We collect personal information including name, phone number, email address, location data, payment information, and ride history. This data is used solely to provide our ride-hailing services, improve user experience, and ensure platform safety.
+
+### Data Usage
+Your data is used to match riders with drivers, process payments, provide customer support, improve our services, and comply with legal requirements. We never sell your personal information to third parties.
+
+### Data Protection
+All user data is encrypted in transit and at rest. We employ industry-standard security measures including SSL/TLS encryption, secure authentication protocols, and regular security audits. Access to personal data is restricted to authorized personnel only.
+
+### Data Retention
+We retain your account data as long as your account is active. Ride history is maintained for 7 years for legal and tax compliance. You can request account deletion at any time, after which your data will be anonymized or deleted within 30 days.
+
+### Third-Party Sharing
+We share limited data with payment processors, mapping services, and analytics providers only as necessary to operate our service. All third-party partners are bound by strict data protection agreements.
+
+## Terms of Service
+
+### Account Responsibilities
+Users must be at least 18 years old to create an account. You are responsible for maintaining the confidentiality of your account credentials. One person per account - sharing accounts is prohibited. You must provide accurate and up-to-date information.
+
+### Acceptable Use
+The platform is for lawful ride-hailing purposes only. Prohibited activities include harassment of drivers or passengers, fraudulent bookings, misuse of promotional codes, interfering with platform operations, and violating local transportation laws.
+
+### Service Availability
+We strive for 99.9% uptime but do not guarantee uninterrupted service. We reserve the right to modify, suspend, or discontinue services with or without notice. Scheduled maintenance will be announced in advance when possible.
+
+### Liability Limitations
+We act as a platform connecting riders and drivers. We are not liable for driver actions, property damage during rides, personal injuries (beyond insurance coverage), or delays due to traffic or weather. Maximum liability is limited to the fare amount of the disputed ride.
+
+### Dispute Resolution
+Disputes should first be reported through in-app support. We offer mediation services for driver-customer conflicts. Unresolved disputes may be escalated to binding arbitration. Legal action must be filed within 1 year of the incident.
+
+## Driver Policies
+
+### Driver Requirements
+Drivers must be at least 21 years old, possess a valid driving license (minimum 2 years), have vehicle insurance and registration, pass background verification, and maintain a clean driving record.
+
+### Vehicle Standards
+Vehicles must be no older than 8 years, pass safety inspections, maintain cleanliness standards, have functioning AC/heating, and display proper insurance and registration.
+
+### Driver Conduct
+Professional behavior is mandatory. Drivers must follow assigned routes unless requested otherwise by customers, maintain vehicle cleanliness, respect customer privacy, not discriminate based on race, gender, religion, or other protected characteristics, and comply with traffic laws.
+
+### Earnings and Payments
+Drivers receive base fare percentage after platform commission, distance and time-based earnings, surge pricing bonuses during peak hours, and tips (100% goes to driver). Weekly payouts are standard; instant payout available for a small fee.
+
+### Account Deactivation
+Accounts may be deactivated for consistently low ratings (below 4.0), customer complaints, document expiration, vehicle safety issues, or violation of platform policies. Drivers have the right to appeal deactivation decisions.
+
+## Customer Policies
+
+### Booking and Cancellation
+Customers can book rides on-demand or schedule in advance. Free cancellation within 2 minutes of booking. Cancellation fees apply after driver assignment. No-shows result in full fare charge.
+
+### Ride Conduct
+Customers must be ready at pickup location within 5 minutes, respect driver and vehicle, not eat or drink without driver permission, not exceed stated passenger capacity, and ensure minors are accompanied by adults.
+
+### Payment Obligations
+Payment is due upon ride completion. Failed payments result in account suspension until cleared. Disputed charges must be reported within 48 hours. Fraudulent payment attempts result in permanent ban.
+
+### Prohibited Items
+Illegal substances, weapons, hazardous materials, and uncontained pets are prohibited. Service animals for passengers with disabilities are always permitted.
+
+## Safety Policies
+
+### Driver Verification
+All drivers undergo background checks including criminal record check, driving history review, identity verification, and document authentication. Drivers are re-verified annually.
+
+### Ride Safety Features
+OTP verification to ensure correct driver-passenger matching, real-time GPS tracking, emergency SOS button, trip sharing with emergency contacts, and 24/7 safety support hotline.
+
+### Incident Reporting
+All safety incidents must be reported immediately through the app or safety hotline. We investigate all reports within 24 hours and take appropriate action including driver suspension, account termination, and coordination with law enforcement when necessary.
+
+### Insurance Coverage
+All rides are covered by commercial insurance including third-party liability, passenger injury coverage, and property damage protection. Coverage details vary by region and comply with local regulations.
+
+## Pricing Policy
+
+### Fare Structure
+Base fare covers pickup and initial distance, per-kilometer charge for distance traveled, per-minute charge for time taken, and ride type multiplier (Economy 1x, Premium 1.5x, Shared 0.7x, Luxury 2x).
+
+### Surge Pricing
+Dynamic pricing applies during high demand to ensure driver availability. Peak hours (8-10 AM, 5-8 PM): 1.5x multiplier. Night hours (11 PM - 6 AM): 1.3x multiplier. Special events: variable multipliers. Surge pricing is clearly shown before booking confirmation.
+
+### Tolls and Fees
+Toll charges are added to the fare, parking fees at destinations may apply, and airport pickup/drop-off fees (where applicable) are included. All additional fees are itemized in the receipt.
+
+### Promotions and Discounts
+New user discounts, referral bonuses, seasonal promotions, and loyalty rewards are offered. Promo codes cannot be combined and have specific terms and conditions. One-time use unless specified otherwise.
+
+## Refund Policy
+
+### Eligible Refunds
+Driver no-show after 10 minutes, significant route deviation without consent, vehicle condition doesn't match listing, double charging or payment errors, and technical issues preventing ride completion are eligible for refunds.
+
+### Refund Process
+Report issue within 48 hours through the app, provide relevant details and evidence, our team reviews within 2 business days, and approved refunds are processed within 5-7 business days.
+
+### Non-Refundable
+Customer no-shows, cancellations after driver assignment (cancellation fee applies), traffic delays, customer-requested route changes, and tolls/parking fees are non-refundable.
+
+## Compliance and Legal
+
+### Regulatory Compliance
+We comply with all local transportation regulations, data protection laws (GDPR, CCPA), payment processing standards (PCI-DSS), and accessibility requirements.
+
+### Age Requirements
+Users must be 18+ to create accounts. Minors can ride when accompanied by adults. Unaccompanied minors aged 13-17 require parental consent and supervision arrangements.
+
+### Prohibited Jurisdictions
+Services are not available in regions where ride-hailing is prohibited by law. Users traveling to such areas will not be able to book rides.
+
+### Updates to Policies
+We reserve the right to update policies with 30 days notice for major changes. Continued use of the service constitutes acceptance. Users can export their data or delete accounts if they disagree with changes.
+
+## Contact Information
+
+For policy questions: legal@rideaggregator.com
+For privacy concerns: privacy@rideaggregator.com
+For general support: support@rideaggregator.com
+24/7 Safety Hotline: 1-800-RIDE-SAFE
+
+Last Updated: February 12, 2026

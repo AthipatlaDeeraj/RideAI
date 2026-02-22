@@ -1,0 +1,125 @@
+# Safety Policies and Escalation Rules
+
+## Rash Driving Incidents
+
+### Definition
+Rash driving includes: sudden acceleration/braking (>20 km/h change in 1 second), excessive speeding (>20 km/h over limit), dangerous lane changes, aggressive tailgating, running red lights.
+
+### Response Protocol
+- **First Incident (Warning 1)**: Send automated warning to driver via app. Log incident in driver record. No immediate action required.
+- **Second Incident (Warning 2)**: Second warning sent. Driver receives mandatory safety training notification. Incident reviewed by safety team within 24 hours.
+- **Third Incident (Escalation)**: Immediate account suspension. Mandatory in-person safety training required before reactivation. Review period: 7-14 days.
+
+### Severity Classification
+- **LOW**: 1-2 speed spikes, max speed 60-80 km/h. Action: Warning only.
+- **MEDIUM**: 2-4 speed spikes, max speed 80-100 km/h. Action: Warning + safety training notification.
+- **HIGH**: 4+ speed spikes, max speed >100 km/h. Action: Immediate escalation after 2 warnings.
+
+### Refund Policy for Rash Driving
+- Customer reports rash driving → Full fare refund if verified by GPS data.
+- Partial refund (50%) if complaint filed but minimal evidence.
+- No refund if customer initiated route changes that appear rushed.
+
+## Phone Usage While Driving
+
+### Detection Criteria
+Phone usage detected via in-cabin camera AI. Detection rate >15% = violation. Monitoring occurs every 2 seconds during ride.
+
+### Response Protocol
+- **First Detection**: Warning sent immediately. Driver must acknowledge via app.
+- **Second Detection**: Account flagged. Mandatory distracted driving course (online, 2 hours).
+- **Third Detection**: 7-day suspension. In-person safety interview required.
+
+### Severity Classification
+- **LOW**: 1-15% detection rate. Minor distraction.
+- **MEDIUM**: 15-30% detection rate. Consistent phone usage.
+- **HIGH**: >30% detection rate. Severe safety risk.
+
+### Refund Policy for Phone Usage
+- Verified phone usage (>30% detection) → 100% refund + $10 credit.
+- Medium detection (15-30%) → 75% refund.
+- Low detection (<15%) → Warning to driver, no refund unless customer requests.
+
+## Customer Complaint Escalation
+
+### Level 1 - Automated Response
+Handle via chatbot for: fare inquiries, route questions, minor delays, payment issues, promo code problems.
+Response time: Immediate (AI) or <1 hour (human review).
+
+### Level 2 - Safety Team Review
+Escalate to human agent for: rash driving complaints, harassment reports, accident reports, repeated violations by same driver, requests for driver disciplinary action.
+Response time: <4 hours during business hours, <24 hours off-hours.
+
+### Level 3 - Management Escalation
+Escalate to management for: legal threats, media inquiries, serious injury claims, driver termination requests, systemic safety issues, regulatory complaints.
+Response time: <2 hours for critical, <8 hours for non-critical.
+
+## Refund Authorization Matrix
+
+### Automatic Refunds (AI-Approved)
+- Wrong pickup location by driver: 100% refund
+- Ride cancelled by driver <2 min before arrival: Full refund + $5 credit
+- Surge pricing error: Refund difference to base fare
+- Promo code not applied: Issue credit for difference
+
+### Human-Reviewed Refunds
+- Safety incidents (rash driving, phone usage): 50-100% based on evidence
+- Route deviation: Up to 100% if driver added >20% distance
+- Unprofessional conduct: 25-100% based on severity
+- Vehicle cleanliness issues: $5-$15 credit
+
+### No Refund Scenarios
+- Customer-requested route changes
+- Traffic delays beyond driver control
+- Customer no-show or late cancellation
+- Minor comfort preferences (music, temperature)
+- Completed rides without specific complaint
+
+## Warning Threshold System
+
+### Warning Accumulation
+- Warnings reset after 90 days of clean record
+- Maximum 2 warnings before escalation
+- Each warning logged permanently in driver history
+- Drivers can view their warning count in app
+
+### Escalation Triggers
+- 3 incidents within 90 days: Mandatory suspension
+- Any HIGH severity incident + 1 prior warning: Immediate review
+- 5 incidents within 365 days: Permanent ban review
+- Single critical incident (accident, injury): Immediate suspension pending investigation
+
+### De-escalation Process
+- Complete safety training: 1 warning credit after 90 days
+- Perfect record for 6 months: All warnings cleared
+- Manager override: Exceptional circumstances only
+- Driver appeal process: Submit within 7 days via support portal
+
+## Customer Support Response Templates
+
+### Rash Driving Complaint Received
+"Thank you for reporting this safety concern. We take rash driving very seriously. We've reviewed the GPS data from your ride on [date] with driver [name]. Our analysis confirms [X] incidents of sudden speed changes. We have issued a [warning/suspension] to the driver and credited your account $[amount]. Your safety is our priority."
+
+### Phone Usage Incident
+"We appreciate you bringing this to our attention. Our in-cabin monitoring detected phone usage during [X]% of your ride, which violates our safety policy. The driver has been issued a [warning/training requirement/suspension]. Your account has been refunded [amount]. We apologize for this experience."
+
+### Escalation Required
+"Your case has been escalated to our safety team for detailed review. A specialist will contact you within [timeframe]. Reference number: [ID]. In the meantime, we've applied a [refund/credit] as a gesture of goodwill."
+
+## Data Privacy in Incident Reports
+
+### Sharing Customer Data
+- Driver receives only: incident type, date, general feedback
+- Driver NEVER receives: customer name, contact info, exact complaint text
+- Anonymized incident reports used for training
+
+### Sharing Driver Data
+- Customer receives: incident confirmation, action taken
+- Customer NEVER receives: driver's personal info, full incident history, other customer complaints
+- Legal requests handled via separate process
+
+### Retention Period
+- Incident reports: 7 years (legal requirement)
+- GPS data: 90 days unless part of active case
+- Camera footage: 30 days unless flagged
+- Chat logs: 365 days

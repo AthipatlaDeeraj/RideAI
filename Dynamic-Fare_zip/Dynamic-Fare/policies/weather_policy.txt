@@ -1,0 +1,12 @@
+Weather Impact Policy
+======================
+
+1. Weather conditions are taken from a reputable weather provider and
+   include precipitation, wind speed, and temperature.
+2. Light rain or mild conditions have no or minimal effect on pricing.
+3. Heavier rain or storms may increase fares slightly to reflect
+   increased risk and slower driving conditions.
+4. Very strong winds or extreme temperatures may also contribute a
+   small multiplier to protect driver safety and availability.
+5. Weather-based multipliers are capped and are always combined with
+   surge, traffic, and base fares in a transparent way.

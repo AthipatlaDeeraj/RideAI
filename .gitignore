@@ -1,0 +1,88 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.env
+.env
+.venv
+venv/
+venv_mac_310/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.history/
+
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env.*
+
+# Data and uploads
+data/db/
+data/*.log*
+uploads/
+backend/uploads/
+license-verification/uploads/
+
+# Misc
+*.zip
+*.tar.gz
+*.bak
+*.swp
+*.tmp
+
+# Ignore test outputs
+*.coverage
+coverage/
+htmlcov/
+
+# Ignore dynamic files
+Dynamic-Fare_zip/*.zip
+Dynamic-Fare_zip/*.tar.gz
+
+# Ignore compiled JS/CSS
+*.map
+
+# Ignore local config
+*.local
+
+# Ignore shell/batch script outputs
+*.sh~
+*.bat~
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore Python virtual environments
+backend/venv*/
+
+# Ignore other project-specific files
+backend/__pycache__/
+chatbot-backend/app/__pycache__/
+license-verification/app/__pycache__/
+
+# Ignore notebook checkpoints
+**/.ipynb_checkpoints/
