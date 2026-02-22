@@ -10,8 +10,8 @@ import httpx
 from .utils import ensure_env, logger, to_float
 
 
-AZURE_WEATHER_URL = "https://atlas.microsoft.com/weather/currentConditions/json"
-
+AZURE_WEATHER_URL = ""
+ 
 
 def _get_weather_subscription() -> str:
     key = os.getenv("AZURE_WEATHER_KEY")

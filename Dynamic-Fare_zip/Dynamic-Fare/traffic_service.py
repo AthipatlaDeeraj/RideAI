@@ -9,7 +9,7 @@ import httpx
 from .utils import ensure_env, logger, to_float
 
 
-AZURE_ROUTE_URL = "https://atlas.microsoft.com/route/directions/json"
+AZURE_ROUTE_URL = ""
 
 
 def _extract_coordinates(pricing_json: Dict[str, Any]) -> Tuple[Optional[float], Optional[float], Optional[float], Optional[float]]:
