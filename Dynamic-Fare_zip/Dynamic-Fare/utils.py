@@ -25,7 +25,6 @@ logger = get_logger()
 
 _DEFAULT_AZURE_MAPS_KEY = os.getenv(
     "DYNAMIC_FARE_FALLBACK_AZURE_MAPS_KEY",
-    "8l3Fw5jy4lQOuoPsUUpYfrc5KqwICTUw3SKu2hDFzM2ImJIabvUnJQQJ99CBACYeBjF6x6J2AAAgAZMP4YDf",
 )
 
 
